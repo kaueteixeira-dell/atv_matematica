@@ -1,0 +1,48 @@
+
+<meta charset="UTF-8">
+<script>
+  // NOMES DOS INTEGRANTES DO GRUPO: Kaue Teixeira
+  
+  /* PROBLEMA 1: Programe as seguintes funções:
+
+f(x) = 2x^2 - 3x + 8
+
+e
+
+g(x) = 3x − 8, se x >= 1,
+
+g(x) = -2x^2 + 8x, se x < 1.
+
+Em seguida aplique essas funções nos seguintes casos: f(−3) e g(5).
+
+
+OBSERVAÇÃO: caso não esteja entendendo a descrição das funções acima (sobretudo da função g(x)), 
+dê uma olhada no arquivo "atividade_programacao-1info1.pdf" para maior clareza.
+*/
+
+// Função
+function f(x){
+
+  const y = 2*x**2 - 3*x + 8;
+  return y
+
+}
+function g(x){
+
+  if (x >= 1){
+    return 3*x - 8;
+  }
+
+  else{
+    return -2*x**2 + 8*x;
+  }
+
+
+}
+// Aplicação
+let aplicacaoF = f(-3);
+let aplicacaoG = g(5);
+
+// Mostra resultado
+  alert(`${aplicacaoF}, ${aplicacaoG}`);
+</script>

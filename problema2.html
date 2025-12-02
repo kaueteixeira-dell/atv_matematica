@@ -1,0 +1,31 @@
+
+<meta charset="UTF-8">
+<script>
+  // NOMES DOS INTEGRANTES DO GRUPO:
+
+  
+  /* PROBLEMA 2:
+  Considere a seguinte situação: a população de um determinado tipo de bactéria triplica de tamanho a cada 2 dias.
+  Construa uma função que calcule a população de uma colônia inicial mente com n bactérias, por um perı́odo de t dias.
+
+Em seguida, aplique sua função para calcular a quantidade de bactérias após decorrido o perı́odo de um mês, para um
+colônia inicialmente com 30 bactérias.
+*/
+
+
+// Função
+  function  calculoPopulacao(x, y){
+    let populacaoFinal = x * Math.pow(3, y / 2);
+    return populacaoFinal;
+  }
+
+
+// Aplicação
+let populacaoInicial = 30;
+let dias = 30;
+let populacaoDepoisDeUmMes = calculoPopulacao(populacaoInicial, dias);
+let populacaoFormatada = populacaoDepoisDeUmMes.toLocaleString('pt-BR');
+
+// Mostra resultado
+alert(`A população após ${dias}, teve a quantidade de ${populacaoFormatada} bactérias!`);
+</script>
